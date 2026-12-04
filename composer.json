@@ -7,7 +7,7 @@
     },
     "require-dev": {
         "aws/aws-sdk-php": "3.401.5",
-        "laravel/framework": "13.42.0",
+        "laravel/framework": "13.44.1",
         "phpunit/phpunit": "13.4.6"
     },
     "suggest": {
